@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm AidaDehdastt</h1>
-<h3 align="center">Jag är en fullstack utvecklare från stockholm.</h3>
+<h3 align="center">Full-stack developer | React & .NET | Stockholm</h3>
 
 - 🌱 I’m currently learning **C#**
 
